@@ -1,20 +1,24 @@
 # Hi, I'm Prathamesh Singh 👋
 
-I'm an AI/ML-focused developer who enjoys turning data and algorithms into practical systems. My recent work spans supervised learning, computer vision, and route reconstruction, with a focus on understanding the full workflow from feature engineering and model evaluation to usable applications.
+I'm a creative developer interested in AI and machine learning, and in building useful software around ideas. I enjoy exploring how data, algorithms, and engineering come together in projects—from reconstructing routes from GPS traces to restoring images and building networked systems.
 
-## 🤖 AI & Machine Learning
+## 🤖 What I'm exploring
 
-- **Machine learning:** classification, feature engineering, model comparison, and evaluation
+- **Applied machine learning:** classification, feature engineering, model comparison, and evaluation
 - **Computer vision:** image restoration and reconstruction metrics
-- **Applied projects:** network failure classification and GPS map matching
-- **Tools:** Python, scikit-learn, pandas, NumPy, Jupyter, and Matplotlib
+- **Algorithms in practice:** GPS map matching, route reconstruction, and network analysis
+- **Tools:** Python, scikit-learn, pandas, NumPy, Jupyter, Matplotlib, C++, and JavaScript
 
 ## 🚀 Featured Projects
 
-- [**PathSnap**](https://github.com/Prathamesh-Singh/PathSnap-ML-Hackathon) — ML-assisted GPS map matching that combines a candidate classifier with an HMM/Viterbi decoder to reconstruct routes.
-- [**Link Failure Prediction**](https://github.com/Prathamesh-Singh/link-failure-prediction-ml) — supervised classification of network link failure conditions using Logistic Regression, Linear SVM, and LDA.
-- [**Enhanced Image Restoration**](https://github.com/Prathamesh-Singh/Enhanced-Image-Restoration-) — image restoration experiments using Gaussian convolution, LU decomposition, least squares, and PSNR evaluation.
+- [**PathSnap**](https://github.com/Prathamesh-Singh/PathSnap-ML-Hackathon) — reconstructs routes from noisy GPS traces by scoring candidate road segments with a classifier, then connecting them with an HMM/Viterbi decoder.
+- [**Link Failure Classification**](https://github.com/Prathamesh-Singh/link-failure-prediction-ml) — compares Logistic Regression, Linear SVM, and LDA on network measurements to classify failure conditions in the same time window.
+- [**Enhanced Image Restoration**](https://github.com/Prathamesh-Singh/Enhanced-Image-Restoration-) — experiments with Gaussian convolution, LU decomposition, and least squares to restore noisy images and evaluate results with PSNR.
+- [**StockBacktester**](https://github.com/Prathamesh-Singh/StockBacktester) — a C++17 backtesting engine that runs a moving-average crossover strategy on historical OHLCV data and reports performance metrics.
+- [**SDN-Based Access Control**](https://github.com/Prathamesh-Singh/SDN-Based-Access-Control-System) — a Mininet and Ryu/OpenFlow project that applies allow/deny rules to control communication between network hosts.
 - [**Amazon ML**](https://github.com/Prathamesh-Singh/amazon-ml) — machine-learning project work in Python.
+
+I also enjoy exploring projects across software, networking, and interactive experiences—always with a focus on learning by building.
 
 ## 📊 GitHub
 
