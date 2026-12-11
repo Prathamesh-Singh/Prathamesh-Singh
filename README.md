@@ -11,7 +11,6 @@ I'm a creative developer interested in AI and machine learning, and in building 
 
 ## 🚀 Featured Projects
 
-- [**PathSnap**](https://github.com/Prathamesh-Singh/PathSnap-ML-Hackathon) — reconstructs routes from noisy GPS traces by scoring candidate road segments with a classifier, then connecting them with an HMM/Viterbi decoder.
 - [**Link Failure Classification**](https://github.com/Prathamesh-Singh/link-failure-prediction-ml) — compares Logistic Regression, Linear SVM, and LDA on network measurements to classify failure conditions in the same time window.
 - [**Enhanced Image Restoration**](https://github.com/Prathamesh-Singh/Enhanced-Image-Restoration-) — experiments with Gaussian convolution, LU decomposition, and least squares to restore noisy images and evaluate results with PSNR.
 - [**StockBacktester**](https://github.com/Prathamesh-Singh/StockBacktester) — a C++17 backtesting engine that runs a moving-average crossover strategy on historical OHLCV data and reports performance metrics.
